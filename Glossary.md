@@ -1,1 +1,1 @@
-Spark Streaming 
+[Spark Streaming](http://spark.apache.org/streaming/): a fast and general engine for large-scale data processing.
