@@ -6,20 +6,19 @@
 5. As a developer, I would like to display the least cost route to the user via a simple UI.
 
 ## Use Cases  
-## UC5
-|Name:       | Add Custom Text    |
+### UC1
+|Name:       | Specify Location    |
 | ------------- |:-------------|
-| Status:      | Feedback form is being filled out by actor. |
-| Triggering Event:      | Actor wants to write free-text feedback for each level hierarchical category.      |
-| Brief Description: | Allows actor to write free-text feedback for each level hierarchical category.      | 
-| Actors: | User      |
-| Preconditions: | Actor is populating a feedback form and clicks the text box field for the corresponding category.      | 
-| Postconditions: | System must add the custom text to the email template.      |
-| Input: | Actor types text in the provided text box for the corresponding category.      | 
-| Output: | System inserts the text into the feedback email template.     | 
-| Normal Execution Path: | 1. Actor opens plugin to fill out feedback form. | 
-|                        | 2. Actor types text into a the corresponding text box of the category they are providing feedback for. |
-|                        | 3. Actor completes all other fields of the feedback form, and clicks on the submit button.|
-|                        | 4. System pulls text written in the field and populates the corresponding section of the email template with the custom text.|
+| Status:      | User has accessed web application through browser. |
+| Triggering Event:      | User wants to fill out start and end locations in a text box.      |
+| Brief Description: | Allows user to input the locations they want to calculate the least cost route to drive between.      | 
+| Preconditions: | User enters text into the start location and end location fields.  | 
+| Postconditions: | System must take the text input and return location points to calculate the least cost route between the points which is then displayed back to the user in UC2.      |
+| Input: | User enters locations into the fields provided on the web application, and presses the "Find Route" button.    | 
+| Output: | System displays the least cost route on the screen.     | 
+| Normal Execution Path: | 1. User accesses web application through browser. | 
+|                        | 2. User types start and end locations into the provided fields on the screen. |
+|                        | 3. User presses "Find route".|
+|                        | 4. System takes location.|
 | Exception Path: |   EP1    | 
 | Corresponding Test Case: | TC5      | 
