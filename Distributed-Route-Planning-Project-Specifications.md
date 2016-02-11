@@ -5,7 +5,7 @@ The distributed route planning project is a web application UI that is able to p
 ### Key Specification Points
 
 *	Find a set of possible routes  
--	Integration with google maps should be able to provide us with the possible routes given starting and ending location
+...-	Integration with google maps should be able to provide us with the possible routes given starting and ending location
 *	Find the cost of each route  
 -	Cost depends on variables we choose (this was left very vague - hr of day, accidents, time to arrive at location)
 *	Design a simple UI to show the result  
