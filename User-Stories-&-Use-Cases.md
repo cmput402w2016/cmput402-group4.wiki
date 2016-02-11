@@ -19,6 +19,10 @@
 | Normal Execution Path: | 1. User accesses web application through browser. | 
 |                        | 2. User types start and end locations into the provided fields on the screen. |
 |                        | 3. User presses "Find route".|
-|                        | 4. System takes location.|
+|                        | 4. System takes location text, associates it with location points using the Google Maps API.|
+|                        | 5. Using the Google Maps API, the system accesses the paths in between the two points and streams the data from team 1's database.|
+|                        | 6. System takes|
+| User Stories Covered: |   UC1, UC2    |
+| Related Use Cases: |   UC2    |  
 | Exception Path: |   EP1    | 
 | Corresponding Test Case: | TC5      | 
