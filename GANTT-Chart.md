@@ -1,2 +1,2 @@
-![GANTT Chart](http://s21.postimg.org/87qklursn/C402_GANTT_Chart.png)
-[ Click Here to View Full size Version](http://postimg.org/image/9ms5aksvn/full/)
+![GANTT Chart](https://raw.githubusercontent.com/cmput402w2016/cmput402-group4/master/Documentation/C402%20GANTT%20Chart.png)
+[ Click Here to View Full size Version](https://raw.githubusercontent.com/cmput402w2016/cmput402-group4/master/Documentation/C402%20GANTT%20Chart.png)
