@@ -60,7 +60,7 @@ Hadoop will be used for handling the data processing this will in turn be used f
 ### Project Communication Plan:  
 #### Internal Communication:  
 Slack will be used to the messaging platform to communicate effectively with other teams and within ourselves when not together.
-Hold two meeting every week to make sure we are on track and project is moving along. Likely be on every Wednesday & Friday.
+Hold two meetings every week to make sure we are on track and project is moving along. Likely be on every Wednesday & Friday.
 
 #### External Communication:  
 Effectively communicate with other teams directly on Wednesday (last hour of class lecture) as well as any time via slack.
