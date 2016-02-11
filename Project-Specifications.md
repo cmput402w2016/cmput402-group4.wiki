@@ -1,3 +1,0 @@
-### High Level Project Description
-
-A web application UI that is able to provide users with possible destination routes from their current location or desired location to final location. Primary location of app will be on the Web. Project is piece of a much bigger project, ideal plan will have it work alongside these other projects stated “Manipulating traffic big data”, “generation of synthetic traffic data”, “Analysis of video in real time”, “Location-based video streaming” & “Distributed Route Planning”. This point forth project will refer to only the “distributed route planning” project piece.
