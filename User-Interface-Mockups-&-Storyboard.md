@@ -1,0 +1,1 @@
+The User interface for our Distributed Route Planning project is fairly simple. It is a web interface that will consist mostly of an embedded google map where users will plan routes as they normally would with google maps. 
