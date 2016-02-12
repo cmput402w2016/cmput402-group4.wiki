@@ -2,7 +2,7 @@
 ## Team Overview and Deadlines
   Team Members: SQUAD
                 
-                Femi, Sabrina & Hassan
+                Femi, Sabrina & Hassaan
 
 ### Project 1 DUE Feb 12.
   
