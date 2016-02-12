@@ -20,6 +20,16 @@ Path -
 
 ## Basic Workflow
 
-# Get start and end location from Google Map
-# Get possible paths from start and end location
-#  
+1. Get start and end location from Google Map
+
+2. Get possible paths from start and end location in the form of directions from the API
+
+3. For each set of directions, convert it into a set of segments which will form a path
+
+4. Send this path to the Spark streaming setup for analysis
+
+5. Update segment values based on computation from Spark
+
+6. Display total cost of all segments added together for each path
+
+7. Highlight cheapest path
