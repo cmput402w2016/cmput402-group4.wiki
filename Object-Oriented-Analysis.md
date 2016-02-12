@@ -12,11 +12,11 @@ Map Controller - Deals with getting data from and putting data onto the google m
 
 Data Controller - Will be in charge of sending paths to the distributed computing setup to calculate costs. It will update the values of the segments once they are computed.
 
-Location - 
+Location - A set of lat and long points. The double values in these objects will have to probably be limited to 5 significant digits because we'll want these locations to be a little more vague than google maps provides. 53.519496, -113.528226 is an example of lat/long that google gives you.
 
-Segment - 
+Segment - A segment is a road which will represent the strip of road between two adjacent intersections. The idea is that a path is made up of several segments + 2 partial segments (since destinations usually arent intersections). 
 
-Path - 
+Path - Represents a set of segments that are traversed to reach a destination. Path also contains a start and end location as well as a total cost.
 
 ## Basic Workflow
 
