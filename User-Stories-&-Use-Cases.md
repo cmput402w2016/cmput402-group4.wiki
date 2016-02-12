@@ -22,6 +22,26 @@
 |                        | 4. System takes location text, associates it with location points using the Google Maps API.|
 |                        | 5. Using the Google Maps API, the system accesses the paths in between the two points and streams the data from team 1's database.|
 |                        | 6. System takes these paths, performing a cost calculation on each and building the least cost path from these results.|
-|                        | 7. The least cost path is displayed to the user on the screen.|
-| User Stories Covered: |   UC1, UC2    |
+|                        | 7. Paths are displayed on screen for the user.|
+| User Stories Covered: |   #1    |
 | Related Use Cases: |   UC2    |  
+
+### UC2
+|Name:       | Highlight Least Cost Path    |
+| ------------- |:-------------|
+| Status:      | User has accessed web application through browser and entered the start and end locations as described in UC1. |
+| Triggering Event:      | User hits "Find route" button.      |
+| Brief Description: | Allows user to view the set of paths and their costs, with the least cost path highlighted.      | 
+| Preconditions: | User has entered text into the start location and end location fields and clicked the "Find Route" button.  | 
+| Postconditions: | System display the different possible routes, their costs and highlight the least cost route on the screen for the user to view.      |
+| Input: | User enters locations into the fields provided on the web application, and presses the "Find Route" button.    | 
+| Output: | System displays the highlighted least cost route on the screen.     | 
+| Normal Execution Path: | 1. User accesses web application through browser. | 
+|                        | 2. User types start and end locations into the provided fields on the screen. |
+|                        | 3. User presses "Find route".|
+|                        | 4. System takes location text, associates it with location points using the Google Maps API.|
+|                        | 5. Using the Google Maps API, the system accesses the paths in between the two points and streams the data from team 1's database.|
+|                        | 6. System takes these paths, performing a cost calculation on each and building the least cost path from these results.|
+|                        | 7. The set of paths and their costs with the least cost path highlighted is displayed to the user on the screen.|
+| User Stories Covered: |   #2    |
+| Related Use Cases: |   UC1    |  
