@@ -16,7 +16,7 @@
 | Postconditions: | System must take the text input and return location points to calculate the least cost route between the points which is then displayed back to the user in UC2.      |
 | Input: | User enters locations into the fields provided on the web application, and presses the "Find Route" button.    | 
 | Output: | System displays the least cost route on the screen.     | 
-| Normal Execution Path: | 1. User accesses web application through browser. | 
+| Execution Path: | 1. User accesses web application through browser. | 
 |                        | 2. User types start and end locations into the provided fields on the screen. |
 |                        | 3. User presses "Find route".|
 |                        | 4. System takes location text, associates it with location points using the Google Maps API.|
@@ -35,7 +35,7 @@
 | Postconditions: | System display the different possible routes, their costs and highlight the least cost route on the screen for the user to view.      |
 | Input: | User enters locations into the fields provided on the web application, and presses the "Find Route" button.    | 
 | Output: | System displays the highlighted least cost route on the screen.     | 
-| Normal Execution Path: | 1. User accesses web application through browser. | 
+| Execution Path: | 1. User accesses web application through browser. | 
 |                        | 2. User types start and end locations into the provided fields on the screen. |
 |                        | 3. User presses "Find route".|
 |                        | 4. System takes location text, associates it with location points using the Google Maps API.|
@@ -70,7 +70,7 @@
 | Postconditions: | System has calculated the costs of each segment of the different routes.      |
 | Input: | The array of routes from the Google API.    | 
 | Output: | The segments for all of the routes with their costs calculated.     | 
-| Normal Execution Path: | 1. Handle each route at a time, breaking them down into segments referred to in the Google API as "Steps". | 
+| Execution Path: | 1. Handle each route at a time, breaking them down into segments referred to in the Google API as "Steps". | 
 |                        | 2. For each step, we apply our cost calculation. |
 |                        | 3. Each of these steps and their costs are saved to the spark database for potential reuse.|
 | User Stories Covered: |   #4    |
@@ -85,7 +85,7 @@
 | Postconditions: | System has displayed the routes with their costs, highlighting the least cost route.      |
 | Input: | Steps of each of the routes with their calculated costs.    | 
 | Output: | The routes and their costs on the map for the user to view.     | 
-| Normal Execution Path: | 1. For each route, retrieve the data for the steps within the route. | 
+| Execution Path: | 1. For each route, retrieve the data for the steps within the route. | 
 |                        | 2. For each route, sum up the costs of all the steps for that route.|
 |                        | 3. Display the data for the route to the map view. |
 |                        | 4. Display the cost for each route alongside their respective route. |
