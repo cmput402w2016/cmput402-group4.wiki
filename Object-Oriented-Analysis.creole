@@ -20,5 +20,6 @@ Path -
 
 ## Basic Workflow
 
-1. Get start and end location from Google Map
-2. ??
+# Get start and end location from Google Map
+# Get possible paths from start and end location
+#  
