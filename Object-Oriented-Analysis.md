@@ -28,8 +28,10 @@ Path -
 
 4. Send this path to the Spark streaming setup for analysis
 
-5. Update segment values based on computation from Spark
+5. For each segment in the path, compute the cost of the segment.
 
-6. Display total cost of all segments added together for each path
+6. Update segment values based on computation from Spark in the local database
 
-7. Highlight cheapest path
+7. Display total cost of all segments added together for each path on the Google map
+
+8. Highlight cheapest path
