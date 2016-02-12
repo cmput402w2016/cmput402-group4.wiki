@@ -1,5 +1,5 @@
-## User Stories  
-1. As a user, I would like to specify a start location and an end location.  
+## User Stories   
+1. [As a user, I would like to specify a start location and an end location.](###UC1)  
 2. As a user, I would like the view the shortest cost path between the start location and end location.
 3. As a developer, I would like to find a set of possible routes between two points that are given to me.
 4. As a developer, I would like to find the cost of each route.
@@ -55,7 +55,7 @@
 | Postconditions: | System display the different possible routes, their costs and highlight the least cost route on the screen for the user to view.      |
 | Input: | User enters locations into the fields provided on the web application, and presses the "Find Route" button.    | 
 | Output: | System displays the highlighted least cost route on the screen.     | 
-| Normal Execution Path: | 1. Get start and end location from Google Directions. | 
+| Execution Path: | 1. Get start and end location from Google Directions. | 
 |                        | 2. Pass these longitudes and latitudes to the Google Directions API using an HTTP request. |
 |                        | 3. The API returns an array of routes for our application to process.|
 | User Stories Covered: |   #3    |
