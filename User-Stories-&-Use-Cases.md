@@ -23,7 +23,6 @@
 |                        | 5. Using the Google Maps API, the system accesses the paths in between the two points and streams the data from team 1's database.|
 |                        | 6. System takes these paths, performing a cost calculation on each and building the least cost path from these results.|
 |                        | 7. Paths are displayed on screen for the user.|
-| User Stories Covered: |   #1    |
 
 ### UC2
 |Name:       | Highlight Least Cost Path    |
@@ -42,7 +41,6 @@
 |                        | 5. Using the Google Maps API, the system accesses the paths in between the two points and streams the data from team 1's database.|
 |                        | 6. System takes these paths, performing a cost calculation on each and building the least cost path from these results.|
 |                        | 7. The set of paths and their costs with the least cost path highlighted is displayed to the user on the screen.|
-| User Stories Covered: |   #2    |
 
 
 ###UC3
@@ -58,7 +56,6 @@
 | Execution Path: | 1. Get start and end location from Google Directions. | 
 |                        | 2. Pass these longitudes and latitudes to the Google Directions API using an HTTP request. |
 |                        | 3. The API returns an array of routes for our application to process.|
-| User Stories Covered: |   #3    |
 
 ###UC4
 |Name:       | Find the Cost of Each Route  |
@@ -73,7 +70,6 @@
 | Execution Path: | 1. Handle each route at a time, breaking them down into segments referred to in the Google API as "Steps". | 
 |                        | 2. For each step, we apply our cost calculation. |
 |                        | 3. Each of these steps and their costs are saved to the spark database for potential reuse.|
-| User Stories Covered: |   #4    |
 
 ###UC5
 |Name:       | Display the Routes  |
@@ -90,4 +86,3 @@
 |                        | 3. Display the data for the route to the map view. |
 |                        | 4. Display the cost for each route alongside their respective route. |
 |                        | 5. Highlight the route that has the lowest cost value. |
-| User Stories Covered: |   #5    |
