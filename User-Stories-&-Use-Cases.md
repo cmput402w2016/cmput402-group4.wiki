@@ -1,9 +1,9 @@
 ## User Stories   
-1. [As a user, I would like to specify a start location and an end location.](###UC1)  
+1. [As a user, I would like to specify a start location and an end location.](#UC1)  
 2. [As a user, I would like the view the shortest cost path between the start location and end location.](###UC2)
 3. [As a developer, I would like to find a set of possible routes between two points that are given to me.](###UC3)
 4. [As a developer, I would like to find the cost of each route.](###UC4)
-5. [As a developer, I would like to display the least cost route to the user via a simple UI.](###UC5)
+5. [As a developer, I would like to display the least cost route to the user via a simple UI.](#UC5)
 
 ## Use Cases  
 ### UC1
