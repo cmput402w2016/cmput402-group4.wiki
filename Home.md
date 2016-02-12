@@ -24,7 +24,7 @@
     *OOD
     *Release planning which includes a quality 
     *Improvement plan (action plan)
-    *Tool use of Gut/Wiki/Issues
+    *Tool use of Git/Wiki/Issues
     *Addresing feedback
   
 ### Project Part 3 DUE April 1
