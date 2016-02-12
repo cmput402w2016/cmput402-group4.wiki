@@ -6,8 +6,11 @@
 
 ![](http://i.imgur.com/Zm5RFbi.jpg)
 
-Map Controller
 
 # Object Behavior and Interactions
+
+Map Controller - Deals with getting data from and putting data onto the google map. It will be used extensively to get paths and locations and then highlight the optimal path.
+
+Data Controller - Will be in charge of sending paths to the distributed computing setup to calculate costs. It will update the values of the segments once they are computed.
 
 # Basic Workflow
