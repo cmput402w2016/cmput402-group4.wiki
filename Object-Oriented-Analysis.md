@@ -4,6 +4,10 @@
 
 # Controllers
 
+![](http://i.imgur.com/Zm5RFbi.jpg)
+
+Map Controller
+
 # Object Behavior and Interactions
 
 # Basic Workflow
