@@ -1,7 +1,5 @@
 [**Apache Hbase**](https://hbase.apache.org/): an open source NoSQL database that provides real-time read/write access to those large datasets. HBase scales linearly to handle huge data sets with billions of rows and millions of columns, and it easily combines data sources that use a wide variety of different structures and schemas.
 
-[**Apache Kafka Producer**](https://cwiki.apache.org/confluence/display/KAFKA/0.8.0+Producer+Example): A class used to create new messages for a specific topic and optional partition in the kafka cluster. We hope to use this technology or similar to create a new stream of data.
-
 [**Cloudera VM**](http://www.cloudera.com/downloads/cdh/5-5-1.html): A hadoop platform that we will use on our own machines before installing to the cloud during the early phases of this project.
 
 [**Google Maps Directions API**](https://developers.google.com/maps/documentation/directions/intro#Steps): A service that calculates directions between locations using an HTTP request.
