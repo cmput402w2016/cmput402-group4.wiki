@@ -18,7 +18,7 @@ It says: “highlight the shortest path”, which is inconsistent with the requi
 ## Release Planning (3)
 Good plan with specification of tasks divided into phases according to project parts.
 The % of completion for the tasks that are listed and expected to be finished is not provided (e.g. tasks ending Feb12).
-It is not evident who tasks are assigned … you need to know who does what with respect to each task. If there are more people assigned to a task you might want to break it up into smaller tasks so that everyone has a clear idea of what their contribution to that task is supposed to be (e.g. Task “coding/documenting code). Assign an id to each task other than the description because as it is now you have same tasks identifiers eg. Review Project Specification, which is actually referred to two different Project parts and therefore actually consists of different activities.
+It is not evident who tasks are assigned … you need to know who does what with respect to each task. If there are more people assigned to a task you might want to break it up into smaller tasks so that everyone has a clear idea of what their contribution to that task is supposed to be (e.g. Task “coding/documenting code). Assign an id to each task other than the description because as it is now you have same tasks identifiers eg. Review Project Specification, which is actually referred to two different Project parts and therefore actually consists of different activities. **(DONE)**
 ### Tool use of Git/Wiki/Issues (5)
 ·       ## Good use of tools
 Glossary (4.5)
