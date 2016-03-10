@@ -18,14 +18,14 @@
 
     *Code release of prototype
     *Tangile Demo
-    *Code documentation
-    *Test Cases
-    *Kiuwan Quality Assessment Report
-    *OOD
-    *Release planning which includes a quality 
+    *Code documentation **done**
+    *Test Cases **done**, maybe add some more
+    *Kiuwan Quality Assessment Report 
+    *OOD **Diego mentioned we do not have to worry about this**
+    *Release planning **done** GANTT CHART 
     *Improvement plan (action plan)
-    *Tool use of Git/Wiki/Issues
-    *Addresing feedback
+    *Tool use of Git/Wiki/Issues **we trying oookkkkkk**
+    *Addressing feedback **done**
   
 ### Project Part 3 DUE April 1
 
