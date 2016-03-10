@@ -69,7 +69,7 @@
 | Output: | The segments for all of the routes with their costs calculated.     | 
 | Execution Path: | 1. Handle each route at a time, breaking them down into segments referred to in the Google API as "Steps". | 
 |                        | 2. For each step, we apply our cost calculation. |
-|                        | 3. Each of these steps and their costs are saved to the spark database for potential reuse.|
+|                        | 3. Each of these steps and their costs are saved to the database (NoSQL) for potential reuse.|
 
 ###UC5
 |Name:       | Display the Routes  |
