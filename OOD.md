@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/cmput402w2016/cmput402-group4/master/Documentation/OOD.png)
+![](https://raw.githubusercontent.com/cmput402w2016/cmput402-group4/master/Documentation/OOD.bmp)
