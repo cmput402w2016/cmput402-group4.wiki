@@ -15,4 +15,8 @@ The User interface for our Distributed Route Planning project is fairly simple. 
 
 **Search Box** Address put in this box, takes on the assumption that you'll like to use your current location and what you put in the search box will be your destination.
 
-**Blue Line** This line shows route to take to be able to get to destination. Multiple lines will be drawn out enabling user to select route.
+**Blue Line** This line shows the route to take to be able to get to users final destination. Multiple lines will be drawn out enabling user to use one possible route, route with the lowest cost value.
+
+***
+
+**To be Implemented** The showing of multiple routes that indicates multiple routes with the "lowest cost value" calculated into possible routes.
