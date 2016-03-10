@@ -10,7 +10,7 @@
 ### User Interface (2.5)
 The input parameters are not shown
 The colors in the route are not explained
-It says: “highlight the shortest path”, which is inconsistent with the requirements (lowest cost value).
+It says: “highlight the shortest path”, which is inconsistent with the requirements (lowest cost value). **(redone)**
 ## OOA (3)
 ·       Associations are not shown in the UML diagram
 ·       Step 4 of the workflow implies that the Spark job is executed each time a user makes a request.  So, if the system has 100 requests in the same minute, then 100 Spark jobs are executed, which is not desirable.  What you want to do with Spark is to execute the job every n seconds/minutes for all the data (or the data in that time window) and store/update the representation of the world in a database.  Then in Step 4, you would submit queries to that database that already has the cost (or something similar) of every segment.  This will also change Step 6.  The rest of the workflow seems fine.
