@@ -11,6 +11,8 @@ The User interface for our Distributed Route Planning project is fairly simple. 
 
 **Submit** When user is done inputting in their begin and final destination they can either press enter keyboard or press this button.
 
-**Reset** A way to just clear input, or take the map to its inital step.
+**Reset** A way to just clear input, or take the map to its initial step.
 
-**Search Box** Adress put in this box, takes on the asumption that you'll like to use your current location and what you put in the search box will be your destination.
+**Search Box** Address put in this box, takes on the assumption that you'll like to use your current location and what you put in the search box will be your destination.
+
+**Blue Line** This line shows route to take to be able to get to destination. Multiple lines will be drawn out enabling user to select route.
