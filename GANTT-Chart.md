@@ -16,6 +16,4 @@
 ![GANTT Chart](http://i.imgur.com/xvVhbYV.png)
 [ Click Here to View Full size Version](http://i.imgur.com/xvVhbYV.png)
 
-**Project is too intertwined with one another to be able to break into smaller portions.
-
-SQUAD Team means pair programming will be taking place among all team members. For this project we believe this is a necessity, so no gets confused about what is going on.**
+**Project is too intertwined with one another to be able to break into smaller portions. SQUAD Team means pair programming will be taking place among all team members. For this project we believe this is a necessity, so no gets confused about what is going on.**
