@@ -93,7 +93,7 @@
 | ------------- |:-------------|
 | Status:      | New incidents locations have been grabbed from Team 2 database and a cost function is implemented in Spark, and this implementation put in mySQL DB. |
 | Triggering Event:      | After a 5 minutes interval (tentative to change) new incident report is pulled from Team 2 DB.      |
-| Brief Description: | Stream receives this incident reports and the cost function is implemented to it, before this values are stored in our mySQL DB. | 
+| Brief Description: | Spark Stream receives this incident reports and the cost function is implemented to it, before this values are stored in our mySQL DB. | 
 | Preconditions: | Every 5 minutes interval (tentative to change)  | 
 | Postconditions: | System has calculated the costs function for each incident and these values are stored in our mySQL DB.|
 | Input: | Incident locations from Team 2    | 
