@@ -4,6 +4,7 @@
 3. [As a developer, I would like to find a set of possible routes between two points that are given to me.](#uc3)
 4. [As a developer, I would like to find the cost of each route.](#uc4)
 5. [As a developer, I would like to display the least cost route to the user via a simple UI.](#uc5)
+6. [System, System should be able to pull new query locations with incident every 5 minutes(tentative to change) from Team 2.](#uc6)
 
 ## Use Cases  
 ### UC1
@@ -86,3 +87,17 @@
 |                        | 3. Display the data for the route to the map view. |
 |                        | 4. Display the cost for each route alongside their respective route. |
 |                        | 5. Highlight the route that has the lowest cost value, taking into consideration all possible incidents. |
+
+###UC6
+|Name:       | Grab new incident locations |
+| ------------- |:-------------|
+| Status:      | New incidents locations have been grabbed from Team 2 database and a cost function is implemented in Spark, and this implementation put in mySQL DB. |
+| Triggering Event:      | After a 5 minutes interval (tentative to change) new incident report is pulled from Team 2 DB.      |
+| Brief Description: | Stream receives this incident reports and the cost function is implemented to it, before this values are stored in our mySQL DB. | 
+| Preconditions: | Every 5 minutes interval (tentative to change)  | 
+| Postconditions: | System has calculated the costs function for each incident and these values are stored in our mySQL DB.|
+| Input: | Incident locations from Team 2    | 
+| Output: | When user queries map for routes, it shows the new routes with new incidents in those routes    | 
+| Execution Path: | 1. Handle each route at a time, breaking them down into segments referred to in the Google API as "Steps". | 
+|                        | 2. For each step, we apply our cost calculation. |
+|                        | 3. Each of these steps and their costs are saved to the database (NoSQL) for potential reuse.|
