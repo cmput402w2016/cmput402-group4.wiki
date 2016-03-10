@@ -26,12 +26,8 @@ Path - Represents a set of segments that are traversed to reach a destination. P
 
 3. For each set of directions, convert it into a set of segments which will form a path
 
-4. Send this path to the Spark streaming setup for analysis
+4. This path is double-checked with our mySQL database to check if any incidents take place along this route
 
-5. For each segment in the path, compute the cost of the segment.
+5. If so, the possible routes are displayed with the route with the lowest cost value highlighted
 
-6. Update segment values based on computation from Spark in the local database
-
-7. Display total cost of all segments added together for each path on the Google map
-
-8. Highlight cheapest path
+6. Spark streaming pulls incidents locations from different Team (Team 1) in a timely fashion (5 mins interval -- tentative to change)
