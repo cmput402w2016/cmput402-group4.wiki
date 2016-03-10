@@ -1,0 +1,1 @@
+**Diego mentioned we shouldn't worry about OOD and focus more on other requirements.**
