@@ -85,4 +85,4 @@
 |                        | 2. For each route, sum up the costs of all the steps for that route.|
 |                        | 3. Display the data for the route to the map view. |
 |                        | 4. Display the cost for each route alongside their respective route. |
-|                        | 5. Highlight the route that has the lowest cost value. |
+|                        | 5. Highlight the route that has the lowest cost value, taking into consideration all possible incidents. |
