@@ -4,8 +4,8 @@
 
 * The requirements are well explained and the normal workflow is clear **(done)**
 * In UC4 it says: “saved to the spark database”.  Spark does not provide a database.  Probably you meant a different database, which in the case of your group can be NoSQL or relational.
-·       It would be nice if you had a potential cost function.  Now you are saying you will use the route with “lowest cost value” (seems like you are adding the cost of the segments), but what happens if the route with lowest cost has a      road block, but the other routes with higher cost don't have blocks?
-·       The use case that is triggered by time and execute the Spark job is missing 
+* It would be nice if you had a potential cost function.  Now you are saying you will use the route with “lowest cost value” (seems like you are adding the cost of the segments), but what happens if the route with lowest cost has a      road block, but the other routes with higher cost don't have blocks?
+* The use case that is triggered by time and execute the Spark job is missing 
 ### User Interface (2.5)
 The input parameters are not shown
 The colors in the route are not explained
