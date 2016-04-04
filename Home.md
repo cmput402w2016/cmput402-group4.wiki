@@ -1,7 +1,7 @@
 ### A subset of the CMPUT 402 Winter 2016 Project
 
 
-Welcome to the wiki for cmput402-group4, which encompasses all of the documentation, user manual and report for the project. A high level report of this system and its functionality is available [here](https://github.com/cmput402w2016/cmput402-group4/wiki/Report).
+Welcome to the wiki for cmput402-group4, which encompasses all of the documentation, user manual and report for the project. A high level report of this system (including how it exists in its deployment form on [team 1's](https://github.com/cmput402w2016/CMPUT402W16T1/wiki) machine and its functionality is available [here](https://github.com/cmput402w2016/cmput402-group4/wiki/Report).
 
 Check out the [installation guide](https://github.com/cmput402w2016/cmput402-group4/wiki/Installation) for information on the dependencies of this system or the [project specifications](https://github.com/cmput402w2016/cmput402-group4/wiki/Distributed-Route-Planning-Project-Specifications), [user stories & use cases](https://github.com/cmput402w2016/cmput402-group4/wiki/User-Stories-&-Use-Cases), and the [user interface mockups](https://github.com/cmput402w2016/cmput402-group4/wiki/User-Interface-Mockups-&-Storyboard) for a more in depth look at the functionalities of the system.
 
