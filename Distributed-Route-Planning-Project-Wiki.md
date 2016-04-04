@@ -1,5 +1,4 @@
-# Distributed Route Planning Project
-## A subset of the CMPUT 402 Winter 2016 Project
+### A subset of the CMPUT 402 Winter 2016 Project
 
 
 Welcome to the wiki for cmput402-group4, which encompasses all of the documentation, user manual and report for the project. A high level report of this system and its functionality is available [here](https://github.com/cmput402w2016/cmput402-group4/wiki/Report).
