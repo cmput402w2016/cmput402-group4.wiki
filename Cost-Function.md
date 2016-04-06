@@ -18,7 +18,7 @@ The current implementation calculates a new cost each time team 1's database is 
 4. Finally, if maxspeed is provided in the data then the algorithm adjusts the cost on account for that too; it subtracts based on faster speeds and adds on to the cost if the maxspeed is slower.  
   
 ### Extending the Algorithm in the Future 
-In the future it would be ideal for the cost function to better take into account the "Cars per hour" key in combination with the road type and number of lanes. In addition, the information outlined below explores additional OSM information that could be broken down and taken into account.  
+In the future it would be ideal for the cost function to better take into account the "Cars per hour" key in combination with the road type and number of lanes. In addition, the information outlined below explores additional OSM information that could be broken down and taken into account as well as possible strategies. 
 
 ### Information Openstreetmap Provides
 We are using the informations provided to us by openstreetmap to be able to compute an appropriate function. All these information should be taken with a grain of salt.
