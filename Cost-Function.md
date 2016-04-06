@@ -41,6 +41,8 @@ If (oneway == Yes && Lanes > 1)
 End if 
 ```
 
+
+
 Our cost function takes into account a combination of different aspects in being able to determine how you’ll get from the start location to ending location. 
 
 Since OSM uses an open tagging system, not all possible information is available. As a result our function checks what information is available and assigns a value based on that information. These values are summed up to calculate a numerical cost for that particular node. 
