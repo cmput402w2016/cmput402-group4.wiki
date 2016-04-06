@@ -15,3 +15,5 @@
 [**Ruby on Rails**](https://en.wikipedia.org/wiki/Ruby_on_Rails): The web application framework which, in conjunction with the [Google Maps Directions API](https://developers.google.com/maps/documentation/directions/intro#Steps) makes up the front end of this project. This application accesses the data stored in the MySQL database.
 
 [**Spark Streaming**](http://spark.apache.org/streaming/): a fast and general engine for large-scale data processing which we use to process the data and calculate cost. This data is then pushed to a MySQL database, which is then accessed by the Rails application which handles the Google Directions API and our UI.   
+
+[**Ngrok**](https://ngrok.com/): Secure tunnels to localhost. A way to access local host of a server through the internet.
