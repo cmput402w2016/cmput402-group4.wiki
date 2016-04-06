@@ -1,6 +1,12 @@
 **Please note that to view the PDFs you will need to click the Desktop icon (to the left of the trash bin right above the file viewing window) or you may click on the "raw" button to download the PDF.**
 ### Kiuwan Analysis Output
 
+[Here is our NEW Kiuwan analysis report.](https://github.com/cmput402w2016/cmput402-group4/blob/master/Documentation/aprilWithoutKafka.pdf) Assessment was run on the front end application of project. The backend is wrapped around layers of application and generated code, in terms of Kafka, Spark Streaming etc. We felt it'll be most appropriate to run the Kiuwan on code we implemented.
+
+[Here is our Kiuwan Analysis Report with producer](https://github.com/cmput402w2016/cmput402-group4/blob/master/Documentation/aprilWithKafka.pdf)
+
+***
+
 [Here is our initial Kiuwan analysis report.](https://github.com/cmput402w2016/cmput402-group4/blob/master/Documentation/initialKiuwanReportOnFrontEnd.pdf) The assessment was run on the front end application of our project; this code is the most fleshed out and finalized in our project thus far. Since very few files were considered, Kiuwan analyzed some code which had not been written by our team and this is where most of it's suggestions for improvements arose.
 
 
