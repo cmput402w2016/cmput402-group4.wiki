@@ -43,7 +43,7 @@ If (oneway == Yes && Lanes > 1)
 End if 
 ```
 
-
+!(INFO from Openstreetmap)[https://github.com/cmput402w2016/cmput402-group4/blob/master/Documentation/Screen%20Shot%202016-04-05%20at%202.50.18%20PM.png]
 
 Our cost function takes into account a combination of different aspects in being able to determine how you’ll get from the start location to ending location. 
 
