@@ -23,7 +23,7 @@ We are using the informations provided to us by openstreetmap to be able to comp
 
 **Traffic per time** - Rely on team two to provide this information to team one. We communicate effectively with team one to grab this information.
 
-**Incidents** - Rely on team three for this information. They provide this to team one and we'll be grabing this information from them.
+**Incidents** - Rely on team three for this information. They provide this to team one and we'll be grabing this information from them. We will be given an incident scale from 1 to 5.
 
 > if we have a **one way == yes && lanes == 2**
 then we have 1 lane going in one direction and the other in the opposite direction.
