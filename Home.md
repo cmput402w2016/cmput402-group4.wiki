@@ -13,18 +13,14 @@ Feel free to explore the [glossary](https://github.com/cmput402w2016/cmput402-gr
 ### Functionality
 The purpose of this project is to create a UI acting as a culmination of the other projects in the cmput402w2016 organization by allowing a user to specify a starting location and an ending location and view the least cost path (as defined by [this cost function.)](https://github.com/cmput402w2016/cmput402-group4/wiki/Cost-Function) This cost is calculated based on data streamed from Team 1's database.   
   
-### Architecture and technology  
+### Architecture and use of technology  
 This project has been broken down into the following 3 major sections:  
   
-1. Front end web application interface  
-2. Back end Postgres database  
-3. Spark streaming component + Kafka producer  
-  
-#### Web Application UI  
+#### 1. Web Application UI (Front end)  
 This application is implemented using Ruby on Rails and Javascript. It makes use of the Google maps directions API to find possible paths based on user specifications.  
   
-#### Postgres database  
-The database stores the most recently calculated costs for 
+#### 2. Postgres database (Back end)  
+The database stores the most recently calculated costs for ways using Open Street Maps (OSM) data for Edmonton. 
   
-#### Spark streaming + Kafka producer  
-This 
+#### 3. Spark streaming + Kafka producer  
+A Kafka producer that sits on team 1's server streams any updates to their database to our application. These updates are received by Pyspark (the python implementation of Apache Spark Streaming) and decoded from their JSON format. We encode the latitudes and longitudes we receive in the streamed data to geohashes (using the Geohash 1.0 package for python) and query our local database (using another python package, psycopg2, to allow us to query postgres) for the existing OSM data we have on the given nodes. 
