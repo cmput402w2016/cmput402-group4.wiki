@@ -3,7 +3,7 @@
 
 [Here is our NEW Kiuwan analysis report.](https://github.com/cmput402w2016/cmput402-group4/blob/master/Documentation/aprilWithoutKafka.pdf) Assessment was run on the front end application of project. The backend is wrapped around layers of application and generated code, in terms of Kafka, Spark Streaming etc. We felt it'll be most appropriate to run the Kiuwan on code we implemented.
 
-[Here is our Kiuwan Analysis Report with producer](https://github.com/cmput402w2016/cmput402-group4/blob/master/Documentation/aprilWithKafka.pdf)
+[Here is our Kiuwan Analysis Report with producer](https://github.com/cmput402w2016/cmput402-group4/blob/master/Documentation/aprilWithKafka.pdf) Here is the Kiuwan report with the producer just for comparison.
 
 ***
 
