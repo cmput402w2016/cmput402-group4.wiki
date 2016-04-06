@@ -10,6 +10,16 @@ An ideal cost function should be able to use all these following points to be ab
 # Algorithm Logic
 > This has proved to be more complicated from the beginning, so I'll take on the approach of starting from the simplest way possible to compute cost and build on this.
 
+### Current Implementation  
+The current implementation calculates a new cost each time team 1's database is updated. The flow of this algorithm flows as follows:  
+1. Checks the key of value we're being streamed; if the key is a traffic incident, we multiply the value by 10 and set that as our starting cost. Or if the key is cars per hour, we simply set that value as the cost.  
+2. The next section loops through the Open Street map data tags which we have queried from our local database and handles them accordingly. If the number of lanes is low (oneway == yes and lanes == 2 is the most restricted example of this) and there is an incident, then the value is multiplied based on the severity of the accident and added to the cost. Otherwise, a weight is added based on the number of lanes and assuming fewer lanes each way would result in increased congestion.  
+3. The algorithm takes into account the road type by adding in a weighted value based on the road type tag.  
+4. Finally, if maxspeed is provided in the data then the algorithm adjusts the cost on account for that too; it subtracts based on faster speeds and adds on to the cost if the maxspeed is slower.  
+  
+### Extending the Algorithm in the Future 
+In the future it would be ideal for the cost function to better take into account the "Cars per hour" key in combination with the road type and number of lanes. In addition, the information outlined below explores additional OSM information that could be broken down and taken into account.  
+
 ### Information Openstreetmap Provides
 We are using the informations provided to us by openstreetmap to be able to compute an appropriate function. All these information should be taken with a grain of salt.
 
@@ -60,4 +70,4 @@ If we get to a road with two possible paths, we prioritize:
 - Road with less incidents on it
 - Road that deals with less bends and turns (likely to have less nodes)
     - Meaning we wouldn’t have to change our course
-- Road with less distance between this node and the node that merge the two roads back together
+- Road with less distance between this node and the node that merge the two roads back together   
