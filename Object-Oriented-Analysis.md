@@ -19,6 +19,8 @@ Segment - A segment is a road which will represent the strip of road between two
 Path - Represents a set of segments that are traversed to reach a destination. Path also contains a start and end location as well as a total cost.
 
 Java - Programming Language of choice.
+
+Python - Little programming used in terms of creating the producer
 ## Basic Workflow
 
 1. Get start and end location from Google Map
