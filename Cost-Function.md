@@ -21,6 +21,8 @@ We are using the informations provided to us by openstreetmap to be able to comp
 
 **Highway** - Primary, Secondary, Trunk, Trunk_link. Openstreetmap dictionary will be closely used to be able to tell apart what each means. Default will be primary.
 
+![Highway Descriptions](https://raw.githubusercontent.com/cmput402w2016/cmput402-group4/master/Documentation/Screen%20Shot%202016-04-05%20at%202.49.56%20PM.png)
+
 **Traffic per time** - Rely on team two to provide this information to team one. We communicate effectively with team one to grab this information.
 
 **Incidents** - Rely on team three for this information. They provide this to team one and we'll be grabing this information from them. We will be given an incident scale from 1 to 5.
