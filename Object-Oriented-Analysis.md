@@ -29,7 +29,7 @@ Python - Little programming used in terms of creating the producer
 
 3. For each set of directions, convert it into a set of segments which will form a path
 
-4. This path is double-checked with our mySQL database to check if any incidents take place along this route
+4. This path is double-checked with our Postgres database to check if any incidents take place along this route
 
 5. If so, the possible routes are displayed with the route with the lowest cost value highlighted
 
