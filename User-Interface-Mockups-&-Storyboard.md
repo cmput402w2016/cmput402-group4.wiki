@@ -19,4 +19,4 @@ The User interface for our Distributed Route Planning project is fairly simple. 
 
 ***
 
-**To be Implemented** The showing of multiple routes that indicates multiple routes with the "lowest cost value" calculated into possible routes.
+**IMPLEMENTED** The showing of multiple routes that indicates multiple routes with the "lowest cost value" calculated into possible routes.
